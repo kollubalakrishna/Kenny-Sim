@@ -1,0 +1,1774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenny Sim - Singapore Real Estate Agent | PropNex Property Agent</title>
+  <meta name="description"
+    content="Kenny Sim - Top rated PropNex Property Agent in Singapore. 5.0★ Google rating with 24 reviews. Residential Sales, HDB Upgrading, Luxury Rentals & Investment Consulting. Call +65 9046 8686.">
+  <meta name="keywords"
+    content="Singapore real estate, PropNex, property agent, HDB upgrading, luxury rentals, investment consulting, Kenny Sim">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { 50: '#FDF8E8', 100: '#F9ECBF', 200: '#F3DA7E', 300: '#EDC83D', 400: '#D4AF37', 500: '#C9A84C', 600: '#B8962F', 700: '#96791F', 800: '#735C17', 900: '#4A3C0F' },
+            green: { 50: '#F1F8E9', 100: '#DCEDC8', 200: '#C5E1A5', 300: '#AED581', 400: '#8BC34A', 500: '#7CB342', 600: '#558B2F', 700: '#33691E', 800: '#1B5E20', 900: '#0D3B0F' },
+            dark: { 50: '#E8EAF6', 100: '#C5CAE9', 200: '#9FA8DA', 300: '#7986CB', 400: '#5C6BC0', 500: '#3F51B5', 600: '#303F9F', 700: '#283593', 800: '#1A1A2E', 900: '#0F0F1A' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0F0F1A;
+      color: #E8EAF6;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #1A1A2E;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #C9A84C;
+      border-radius: 4px;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .glass-gold {
+      background: rgba(201, 168, 76, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 168, 76, 0.2);
+    }
+
+    .glass-green {
+      background: rgba(124, 179, 66, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(124, 179, 66, 0.2);
+    }
+
+    .glass-white {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 168, 76, 0.15);
+    }
+
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #D4AF37, #F3DA7E, #C9A84C);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .text-green-gradient {
+      background: linear-gradient(135deg, #7CB342, #AED581, #558B2F);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    @keyframes pulse-gold {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+      }
+
+      70% {
+        box-shadow: 0 0 0 12px rgba(212, 175, 55, 0);
+      }
+    }
+
+    .animate-fadeInLeft {
+      animation: fadeInLeft 0.8s ease-out forwards;
+    }
+
+    .animate-fadeInRight {
+      animation: fadeInRight 0.8s ease-out forwards;
+    }
+
+    .animate-float {
+      animation: float 5s ease-in-out infinite;
+    }
+
+    .animate-pulse-gold {
+      animation: pulse-gold 2s infinite;
+    }
+
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(15, 15, 26, 0.93) 0%, rgba(26, 26, 46, 0.88) 50%, rgba(15, 15, 26, 0.78) 100%);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .property-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .property-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px rgba(201, 168, 76, 0.15);
+    }
+
+    .property-card:hover .property-overlay {
+      opacity: 1;
+    }
+
+    .property-card:hover .property-img {
+      transform: scale(1.08);
+    }
+
+    .service-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(201, 168, 76, 0.4);
+      box-shadow: 0 16px 48px rgba(201, 168, 76, 0.12);
+    }
+
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    .mobile-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s;
+    }
+
+    .mobile-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .enquiry-popup {
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.9);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .enquiry-popup.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1);
+    }
+
+    .testimonial-track {
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .header-solid {
+      background: rgba(15, 15, 26, 0.92) !important;
+      backdrop-filter: blur(20px) !important;
+      border-bottom: 1px solid rgba(201, 168, 76, 0.15) !important;
+    }
+
+    .pricing-featured {
+      position: relative;
+    }
+
+    .pricing-featured::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #D4AF37, #7CB342, #D4AF37);
+      z-index: -1;
+    }
+
+    .bg-glow-gold {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: rgba(201, 168, 76, 0.06);
+      filter: blur(100px);
+      pointer-events: none;
+    }
+
+    .bg-glow-green {
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      background: rgba(124, 179, 66, 0.05);
+      filter: blur(100px);
+      pointer-events: none;
+    }
+
+    .filter-select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M6 8L1 3h10z' fill='%23D4AF37'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+    }
+
+    .toast {
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FLOATING ENQUIRY BUTTON -->
+  <div id="floatingEnquiry"
+    class="fixed left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 bottom-6 z-50 animate-pulse-gold"
+    style="z-index:9998;">
+    <button onclick="openEnquiry()"
+      class="flex items-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-semibold text-sm shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300">
+      <span class="iconify" data-icon="mdi:message-text" data-width="20"></span>
+      <span class="hidden sm:inline">Enquiry Now</span>
+      <span class="sm:hidden">Enquire</span>
+    </button>
+  </div>
+
+  <!-- FLOATING SOCIAL MEDIA -->
+  <div id="floatingSocial" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3" style="z-index:9997;">
+    <a href="https://wa.me/6590468686" target="_blank"
+      class="w-11 h-11 rounded-full glass-gold flex items-center justify-center hover:bg-green-500 hover:text-white transition-all duration-300 group"
+      title="WhatsApp">
+      <span class="iconify text-gold-400 group-hover:text-white" data-icon="mdi:whatsapp" data-width="22"></span>
+    </a>
+    <a href="#"
+      class="w-11 h-11 rounded-full glass-gold flex items-center justify-center hover:bg-blue-500 hover:text-white transition-all duration-300 group"
+      title="Facebook">
+      <span class="iconify text-gold-400 group-hover:text-white" data-icon="mdi:facebook" data-width="22"></span>
+    </a>
+    <a href="#"
+      class="w-11 h-11 rounded-full glass-gold flex items-center justify-center hover:bg-pink-500 hover:text-white transition-all duration-300 group"
+      title="Instagram">
+      <span class="iconify text-gold-400 group-hover:text-white" data-icon="mdi:instagram" data-width="22"></span>
+    </a>
+    <a href="tel:+6590468686"
+      class="w-11 h-11 rounded-full glass-gold flex items-center justify-center hover:bg-gold-400 hover:text-dark-900 transition-all duration-300 group"
+      title="Call">
+      <span class="iconify text-gold-400 group-hover:text-dark-900" data-icon="mdi:phone" data-width="22"></span>
+    </a>
+  </div>
+
+  <!-- ENQUIRY POPUP -->
+  <div id="enquiryOverlay"
+    class="fixed inset-0 z-[10000] bg-black/60 flex items-center justify-center p-4 enquiry-popup">
+    <div class="relative w-full max-w-md glass-white rounded-2xl p-8 shadow-2xl">
+      <button onclick="closeEnquiry()"
+        class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gold-100 transition">
+        <span class="iconify text-gray-500" data-icon="mdi:close" data-width="18"></span>
+      </button>
+      <h3 class="font-display text-2xl font-bold text-dark-900 mb-1">Enquiry Now</h3>
+      <p class="text-gray-500 text-sm mb-6">Fill in the form and Kenny will get back to you shortly.</p>
+      <form id="enquiryForm" onsubmit="submitEnquiry(event)" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+          <input type="text" required
+            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-100 outline-none transition text-dark-900"
+            placeholder="Your name">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+          <input type="tel" required
+            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-100 outline-none transition text-dark-900"
+            placeholder="+65 XXXX XXXX">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+          <input type="email"
+            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-100 outline-none transition text-dark-900"
+            placeholder="your@email.com">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Interested In</label>
+          <select
+            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-100 outline-none transition text-dark-900 filter-select">
+            <option>Residential Sales</option>
+            <option>HDB Upgrading</option>
+            <option>Luxury Rentals</option>
+            <option>Investment Consulting</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+          <textarea rows="3"
+            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-100 outline-none transition text-dark-900 resize-none"
+            placeholder="Tell us what you're looking for..."></textarea>
+        </div>
+        <button type="submit"
+          class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg hover:scale-[1.02] transition-all duration-300">
+          Submit Enquiry
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="mainHeader" class="fixed top-0 left-0 right-0 z-[9999] transition-all duration-500"
+    style="background:transparent;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#" class="flex items-center gap-3 group">
+          <div
+            class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-green-500 flex items-center justify-center">
+            <span class="font-display font-bold text-dark-900 text-lg">K</span>
+          </div>
+          <div>
+            <span class="font-display text-xl font-bold text-white group-hover:text-gold-400 transition">Kenny
+              Sim</span>
+            <span class="hidden sm:block text-[10px] text-gold-400 tracking-widest uppercase -mt-0.5">PropNex
+              Agent</span>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="#hero" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Home</a>
+          <a href="#about" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">About</a>
+          <a href="#services" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Services</a>
+          <a href="#properties" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Properties</a>
+          <a href="#testimonials" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Reviews</a>
+          <a href="#pricing" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Plans</a>
+          <a href="#events" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Events</a>
+          <a href="#contact" class="text-sm text-gray-300 hover:text-gold-400 transition font-medium">Contact</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="tel:+6590468686"
+            class="flex items-center gap-2 text-sm text-gold-400 hover:text-gold-300 transition">
+            <span class="iconify" data-icon="mdi:phone" data-width="16"></span>+65 9046 8686
+          </a>
+          <button onclick="openEnquiry()"
+            class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-semibold text-sm hover:shadow-lg hover:scale-105 transition-all duration-300">
+            Get Consultation
+          </button>
+        </div>
+        <button id="mobileToggle" onclick="toggleMobileMenu()"
+          class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+          <span class="block w-6 h-0.5 bg-white transition-all duration-300" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-white transition-all duration-300" id="bar2"></span>
+          <span class="block w-4 h-0.5 bg-gold-400 transition-all duration-300" id="bar3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileOverlay" class="fixed inset-0 z-[9998] bg-black/60 mobile-overlay lg:hidden"
+    onclick="toggleMobileMenu()"></div>
+  <div id="mobileMenu"
+    class="fixed top-0 right-0 bottom-0 w-80 max-w-[85vw] z-[9999] bg-dark-800/98 backdrop-blur-xl mobile-menu lg:hidden">
+    <div class="p-6">
+      <div class="flex items-center justify-between mb-10">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold-400 to-green-500 flex items-center justify-center">
+            <span class="font-display font-bold text-dark-900 text-sm">K</span>
+          </div>
+          <span class="font-display text-lg font-bold text-white">Kenny Sim</span>
+        </div>
+        <button onclick="toggleMobileMenu()" class="w-8 h-8 rounded-full glass flex items-center justify-center">
+          <span class="iconify text-white" data-icon="mdi:close" data-width="18"></span>
+        </button>
+      </div>
+      <nav class="space-y-1">
+        <a href="#hero" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:home" data-width="20"></span>Home</a>
+        <a href="#about" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:account" data-width="20"></span>About</a>
+        <a href="#services" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:briefcase" data-width="20"></span>Services</a>
+        <a href="#properties" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:home-city" data-width="20"></span>Properties</a>
+        <a href="#testimonials" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:star" data-width="20"></span>Reviews</a>
+        <a href="#pricing" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:tag" data-width="20"></span>Plans</a>
+        <a href="#events" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:calendar" data-width="20"></span>Events</a>
+        <a href="#contact" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 hover:text-gold-400 hover:bg-white/5 transition"><span
+            class="iconify" data-icon="mdi:map-marker" data-width="20"></span>Contact</a>
+      </nav>
+      <div class="mt-8 pt-6 border-t border-white/10">
+        <a href="tel:+6590468686" class="flex items-center gap-2 text-gold-400 mb-4">
+          <span class="iconify" data-icon="mdi:phone" data-width="18"></span>+65 9046 8686
+        </a>
+        <button onclick="openEnquiry();toggleMobileMenu();"
+          class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm">Get
+          Consultation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1920&q=80"
+        alt="Singapore Marina Bay skyline with luxury real estate" class="w-full h-full object-cover">
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+    <div class="bg-glow-gold -top-20 -right-20"></div>
+    <div class="bg-glow-green bottom-20 -left-20"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-28 pb-12">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="animate-fadeInLeft">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-gold mb-6">
+            <span class="iconify text-gold-400" data-icon="mdi:star" data-width="16"></span>
+            <span class="text-xs font-semibold text-gold-400 tracking-wide uppercase">5.0★ Rated PropNex Agent</span>
+          </div>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.05] mb-6">
+            Find Your <br>
+            <span class="text-gold-gradient">Dream Singapore</span><br>
+            Home
+          </h1>
+          <p class="text-lg text-gray-400 leading-relaxed mb-8 max-w-lg">
+            Expert guidance through Singapore's dynamic property market. From HDB upgrades to luxury investments, Kenny
+            Sim delivers results with integrity and excellence.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button onclick="openEnquiry()"
+              class="px-8 py-4 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-xl hover:scale-105 transition-all duration-300 flex items-center gap-2">
+              <span class="iconify" data-icon="mdi:magnify" data-width="18"></span>Explore Properties
+            </button>
+            <a href="tel:+6590468686"
+              class="px-8 py-4 rounded-xl glass-gold text-gold-400 font-semibold text-sm hover:bg-gold-400/20 transition-all duration-300 flex items-center gap-2">
+              <span class="iconify" data-icon="mdi:phone" data-width="18"></span>Call Now
+            </a>
+          </div>
+          <div class="flex gap-8 mt-10 pt-8 border-t border-white/10">
+            <div>
+              <div class="text-2xl font-bold text-gold-gradient font-display">200+</div>
+              <div class="text-xs text-gray-500 mt-1">Properties Sold</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-green-gradient font-display">5.0★</div>
+              <div class="text-xs text-gray-500 mt-1">Google Rating</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-gold-gradient font-display">10+</div>
+              <div class="text-xs text-gray-500 mt-1">Years Experience</div>
+            </div>
+          </div>
+        </div>
+        <!-- Right Column - Lifestyle Image -->
+        <div class="animate-fadeInRight relative">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=700&q=80"
+              alt="Happy couple celebrating their new luxury home"
+              class="w-full h-[400px] sm:h-[500px] lg:h-[580px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-900/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <div class="glass rounded-xl p-4 flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-green-500 flex items-center justify-center flex-shrink-0">
+                  <span class="iconify text-dark-900" data-icon="mdi:home-heart" data-width="20"></span>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-white">Your New Home Awaits</div>
+                  <div class="text-xs text-gray-400">Let Kenny find the perfect match for you</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -top-4 -right-4 lg:-right-8 glass-gold rounded-2xl p-4 animate-float">
+            <div class="flex items-center gap-2">
+              <span class="iconify text-gold-400" data-icon="mdi:shield-check" data-width="24"></span>
+              <div>
+                <div class="text-xs font-bold text-white">CEA Licensed</div>
+                <div class="text-[10px] text-gray-400">PropNex Realty</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROPERTY FILTER -->
+  <section class="relative z-20 -mt-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-gold rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+          <div>
+            <label class="block text-xs font-semibold text-gold-400 mb-2 uppercase tracking-wider">Location</label>
+            <select
+              class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition filter-select pr-8">
+              <option value="">All Locations</option>
+              <option>Central Area</option>
+              <option>Orchard</option>
+              <option>Marina Bay</option>
+              <option>Sentosa</option>
+              <option>Toa Payoh</option>
+              <option>Bishan</option>
+              <option>Tampines</option>
+              <option>Jurong</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gold-400 mb-2 uppercase tracking-wider">Property Type</label>
+            <select
+              class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition filter-select pr-8">
+              <option value="">All Types</option>
+              <option>Condominium</option>
+              <option>HDB Flat</option>
+              <option>Landed Property</option>
+              <option>Executive Condo</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gold-400 mb-2 uppercase tracking-wider">Price Range</label>
+            <select
+              class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition filter-select pr-8">
+              <option value="">Any Price</option>
+              <option>Under $500K</option>
+              <option>$500K - $1M</option>
+              <option>$1M - $2M</option>
+              <option>$2M - $5M</option>
+              <option>$5M+</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gold-400 mb-2 uppercase tracking-wider">Bedrooms</label>
+            <select
+              class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition filter-select pr-8">
+              <option value="">Any</option>
+              <option>1 Bedroom</option>
+              <option>2 Bedrooms</option>
+              <option>3 Bedrooms</option>
+              <option>4+ Bedrooms</option>
+            </select>
+          </div>
+          <button onclick="showToast('Search feature coming soon! Contact Kenny for personalized results.')"
+            class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2">
+            <span class="iconify" data-icon="mdi:magnify" data-width="18"></span>Search
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-gold top-0 right-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center reveal">
+        <div class="relative">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+              alt="Kenny Sim - Professional PropNex Property Agent" class="w-full h-[400px] sm:h-[520px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-900/50 to-transparent"></div>
+          </div>
+          <div class="absolute -bottom-6 -right-4 sm:right-6 glass-gold rounded-2xl p-5 shadow-xl animate-float">
+            <div class="flex items-center gap-1 mb-2">
+              <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+              <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+              <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+              <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+              <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+            </div>
+            <div class="text-2xl font-bold text-white font-display">5.0</div>
+            <div class="text-xs text-gray-400">24 Google Reviews</div>
+          </div>
+          <div class="absolute top-6 -left-4 sm:left-6 glass-green rounded-xl p-4 shadow-lg">
+            <div class="text-2xl font-bold text-green-gradient font-display">10+</div>
+            <div class="text-xs text-gray-400">Years Experience</div>
+          </div>
+        </div>
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-gold mb-4">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+            <span class="text-xs font-semibold text-gold-400 tracking-wide uppercase">About Kenny Sim</span>
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Your Trusted <span class="text-gold-gradient">Singapore</span> Property Advisor
+          </h2>
+          <p class="text-gray-400 leading-relaxed mb-6">
+            With over a decade of experience in Singapore's real estate market, Kenny Sim has built a reputation for
+            delivering exceptional results. As a dedicated PropNex Property Agent, Kenny combines deep market knowledge
+            with a genuine commitment to helping every client find their perfect home or investment.
+          </p>
+          <p class="text-gray-400 leading-relaxed mb-8">
+            Whether you're a first-time homebuyer, looking to upgrade your HDB flat, or seeking a premium luxury
+            property, Kenny provides personalized guidance every step of the way — from market analysis and viewings to
+            negotiation and completion.
+          </p>
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-gold-400" data-icon="mdi:certificate" data-width="20"></span>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-white">CEA Licensed</div>
+                <div class="text-xs text-gray-500">Registered Agent</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-green-400" data-icon="mdi:handshake" data-width="20"></span>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-white">Trusted Advisor</div>
+                <div class="text-xs text-gray-500">24 Happy Reviews</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-gold-400" data-icon="mdi:chart-timeline-variant" data-width="20"></span>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-white">Market Expert</div>
+                <div class="text-xs text-gray-500">Data-Driven Insights</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-green-400" data-icon="mdi:clock-check" data-width="20"></span>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-white">24/7 Available</div>
+                <div class="text-xs text-gray-500">Always Reachable</div>
+              </div>
+            </div>
+          </div>
+          <button onclick="openEnquiry()"
+            class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg hover:scale-105 transition-all duration-300 inline-flex items-center gap-2">
+            <span class="iconify" data-icon="mdi:account-plus" data-width="18"></span>Connect With Kenny
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-green top-1/2 left-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-green mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span>
+          <span class="text-xs font-semibold text-green-400 tracking-wide uppercase">Premium Services</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          Comprehensive <span class="text-green-gradient">Real Estate</span> Solutions
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">From finding your dream home to maximizing your investment returns,
+          Kenny offers end-to-end property services tailored to your unique needs.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <!-- Service 1 -->
+        <div class="service-card glass rounded-2xl overflow-hidden group cursor-pointer">
+          <div class="h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1522798447532-2172674150a2?auto=format&fit=crop&w=400&q=80"
+              alt="Modern condominium buildings in Singapore"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/20 to-gold-600/20 flex items-center justify-center mb-4 -mt-12 relative z-10 border border-gold-400/20">
+              <span class="iconify text-gold-400" data-icon="mdi:home-city" data-width="24"></span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Residential Sales</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Expert guidance for buying and selling private
+              residential properties across Singapore, from condos to landed homes.</p>
+            <a href="#" onclick="openEnquiry();return false;"
+              class="inline-flex items-center gap-1 text-gold-400 text-sm font-semibold hover:gap-2 transition-all">
+              Learn More <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+            </a>
+          </div>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card glass rounded-2xl overflow-hidden group cursor-pointer">
+          <div class="h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=400&q=80"
+              alt="HDB residential buildings in Singapore"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400/20 to-green-600/20 flex items-center justify-center mb-4 -mt-12 relative z-10 border border-green-400/20">
+              <span class="iconify text-green-400" data-icon="mdi:home-move" data-width="24"></span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">HDB Upgrading</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Seamless transition from HDB to executive condominiums
+              or private properties. Maximize your upgrade potential.</p>
+            <a href="#" onclick="openEnquiry();return false;"
+              class="inline-flex items-center gap-1 text-green-400 text-sm font-semibold hover:gap-2 transition-all">
+              Learn More <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+            </a>
+          </div>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card glass rounded-2xl overflow-hidden group cursor-pointer">
+          <div class="h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=400&q=80"
+              alt="Luxury apartment interior with city view"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/20 to-gold-600/20 flex items-center justify-center mb-4 -mt-12 relative z-10 border border-gold-400/20">
+              <span class="iconify text-gold-400" data-icon="mdi:key-variant" data-width="24"></span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Luxury Rentals</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Access Singapore's finest rental properties in prime
+              districts. Personalized matching for expats and professionals.</p>
+            <a href="#" onclick="openEnquiry();return false;"
+              class="inline-flex items-center gap-1 text-gold-400 text-sm font-semibold hover:gap-2 transition-all">
+              Learn More <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+            </a>
+          </div>
+        </div>
+        <!-- Service 4 -->
+        <div class="service-card glass rounded-2xl overflow-hidden group cursor-pointer">
+          <div class="h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80"
+              alt="Real estate investment analytics dashboard"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400/20 to-green-600/20 flex items-center justify-center mb-4 -mt-12 relative z-10 border border-green-400/20">
+              <span class="iconify text-green-400" data-icon="mdi:chart-areaspline" data-width="24"></span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Investment Consulting</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Data-driven investment strategies for maximum ROI.
+              Market analysis, portfolio reviews, and opportunity identification.</p>
+            <a href="#" onclick="openEnquiry();return false;"
+              class="inline-flex items-center gap-1 text-green-400 text-sm font-semibold hover:gap-2 transition-all">
+              Learn More <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTIES -->
+  <section id="properties" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-gold bottom-0 right-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-gold mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+          <span class="text-xs font-semibold text-gold-400 tracking-wide uppercase">Featured Listings</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          Premium <span class="text-gold-gradient">Properties</span> Gallery
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Handpicked selection of Singapore's finest properties. Each listing
+          is personally vetted by Kenny for quality and value.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Property 1 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80"
+              alt="Marina Bay Residences luxury condominium"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-gold-400 font-display font-bold text-lg mb-1">$2,800,000</div>
+                <div class="text-white text-sm">3 Bed · 2 Bath · 1,250 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-gold-400 text-dark-900 text-xs font-bold hover:bg-gold-300 transition">View
+                  Details</button>
+              </div>
+            </div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-green-500 text-white text-xs font-bold">Featured
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">Marina Bay Residences</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>Marina Bay, District
+              1
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>3
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>2 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>1,250 sqft</span>
+            </div>
+          </div>
+        </div>
+        <!-- Property 2 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80"
+              alt="Orchard Park Suites luxury apartment"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-gold-400 font-display font-bold text-lg mb-1">$1,950,000</div>
+                <div class="text-white text-sm">2 Bed · 2 Bath · 980 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-gold-400 text-dark-900 text-xs font-bold hover:bg-gold-300 transition">View
+                  Details</button>
+              </div>
+            </div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold-400 text-dark-900 text-xs font-bold">New
+              Listing</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">Orchard Park Suites</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>Orchard, District 9
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>2
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>2 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>980 sqft</span>
+            </div>
+          </div>
+        </div>
+        <!-- Property 3 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80"
+              alt="Sentosa Cove luxury landed villa with pool"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-gold-400 font-display font-bold text-lg mb-1">$8,500,000</div>
+                <div class="text-white text-sm">5 Bed · 5 Bath · 5,000 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-gold-400 text-dark-900 text-xs font-bold hover:bg-gold-300 transition">View
+                  Details</button>
+              </div>
+            </div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-red-500 text-white text-xs font-bold">Exclusive
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">Sentosa Cove Villa</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>Sentosa Cove,
+              District 4
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>5
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>5 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>5,000 sqft</span>
+            </div>
+          </div>
+        </div>
+        <!-- Property 4 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80"
+              alt="Toa Payoh modern HDB apartment interior"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-green-400 font-display font-bold text-lg mb-1">$680,000</div>
+                <div class="text-white text-sm">4 Bed · 2 Bath · 1,100 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-green-500 text-white text-xs font-bold hover:bg-green-400 transition">View
+                  Details</button>
+              </div>
+            </div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-green-500 text-white text-xs font-bold">HDB
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">Toa Payoh Emerald</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>Toa Payoh, District
+              12
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>4
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>2 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>1,100 sqft</span>
+            </div>
+          </div>
+        </div>
+        <!-- Property 5 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80"
+              alt="East Coast Prestige modern condominium"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-gold-400 font-display font-bold text-lg mb-1">$1,450,000</div>
+                <div class="text-white text-sm">3 Bed · 2 Bath · 1,050 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-gold-400 text-dark-900 text-xs font-bold hover:bg-gold-300 transition">View
+                  Details</button>
+              </div>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">East Coast Prestige</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>East Coast, District
+              15
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>3
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>2 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>1,050 sqft</span>
+            </div>
+          </div>
+        </div>
+        <!-- Property 6 -->
+        <div class="property-card glass rounded-2xl overflow-hidden group">
+          <div class="relative overflow-hidden h-64">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80"
+              alt="Bishan Skyline high-rise residential towers"
+              class="property-img w-full h-full object-cover transition-transform duration-500">
+            <div
+              class="property-overlay absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/30 to-transparent opacity-0 transition-opacity duration-300 flex items-end p-5">
+              <div>
+                <div class="text-gold-400 font-display font-bold text-lg mb-1">$1,680,000</div>
+                <div class="text-white text-sm">3 Bed · 3 Bath · 1,200 sqft</div>
+                <button onclick="openEnquiry()"
+                  class="mt-3 px-4 py-2 rounded-lg bg-gold-400 text-dark-900 text-xs font-bold hover:bg-gold-300 transition">View
+                  Details</button>
+              </div>
+            </div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold-400 text-dark-900 text-xs font-bold">
+              Popular</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display text-lg font-bold text-white mb-1">Bishan Skyline</h3>
+            <div class="flex items-center gap-1 text-gray-400 text-sm mb-3">
+              <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="14"></span>Bishan, District 20
+            </div>
+            <div class="flex gap-3 text-xs text-gray-500">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:bed" data-width="14"></span>3
+                Beds</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:shower"
+                  data-width="14"></span>3 Baths</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:vector-square"
+                  data-width="14"></span>1,200 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-green top-0 left-1/2"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-gold mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+          <span class="text-xs font-semibold text-gold-400 tracking-wide uppercase">Client Testimonials</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          What Clients <span class="text-gold-gradient">Say</span>
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Real reviews from real clients. Kenny's 5.0-star Google rating speaks
+          for itself.</p>
+      </div>
+      <div class="relative reveal">
+        <div class="overflow-hidden">
+          <div id="testimonialTrack" class="testimonial-track flex">
+            <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+              <div class="glass-gold rounded-2xl p-6 h-full">
+                <div class="flex items-center gap-1 mb-4">
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5">"Kenny helped us find our first home in Singapore.
+                  His knowledge of the market and patience in explaining every detail made the whole process
+                  stress-free. Highly recommended!"</p>
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&h=80&q=80"
+                    alt="Jason" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="text-sm font-semibold text-white">Jason & Linda</div>
+                    <div class="text-xs text-gray-500">First-time Homebuyers</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+              <div class="glass-green rounded-2xl p-6 h-full">
+                <div class="flex items-center gap-1 mb-4">
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5">"Upgrading from our HDB to an EC seemed daunting,
+                  but Kenny made it seamless. He handled everything from valuation to paperwork. Truly a professional
+                  who goes above and beyond."</p>
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=80&h=80&q=80"
+                    alt="Mr. Tan" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="text-sm font-semibold text-white">Mr. Tan</div>
+                    <div class="text-xs text-gray-500">HDB Upgrader</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+              <div class="glass-gold rounded-2xl p-6 h-full">
+                <div class="flex items-center gap-1 mb-4">
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5">"As an expat, I was worried about navigating
+                  Singapore's property market. Kenny's expertise in luxury rentals was invaluable. Found a beautiful
+                  apartment in Orchard within a week!"</p>
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&h=80&q=80"
+                    alt="Sarah Chen" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="text-sm font-semibold text-white">Sarah Chen</div>
+                    <div class="text-xs text-gray-500">Expat Renter</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+              <div class="glass-green rounded-2xl p-6 h-full">
+                <div class="flex items-center gap-1 mb-4">
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5">"Kenny's investment insights helped me grow my
+                  property portfolio significantly. His data-driven approach and market timing advice are second to
+                  none. A trusted advisor indeed."</p>
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&h=80&q=80"
+                    alt="Robert Wong" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="text-sm font-semibold text-white">Robert Wong</div>
+                    <div class="text-xs text-gray-500">Property Investor</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-3">
+              <div class="glass-gold rounded-2xl p-6 h-full">
+                <div class="flex items-center gap-1 mb-4">
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star" data-width="18"></span>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5">"We were newlyweds looking for our first home
+                  together. Kenny understood our needs perfectly and found us a beautiful place within our budget. So
+                  grateful for his dedication!"</p>
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=80&h=80&q=80"
+                    alt="David & Nina" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="text-sm font-semibold text-white">David & Nina</div>
+                    <div class="text-xs text-gray-500">Newlyweds</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-4 mt-8">
+          <button onclick="slideTestimonial(-1)"
+            class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-gold-400/20 transition">
+            <span class="iconify text-gold-400" data-icon="mdi:chevron-left" data-width="24"></span>
+          </button>
+          <div class="flex gap-2" id="testimonialDots"></div>
+          <button onclick="slideTestimonial(1)"
+            class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-gold-400/20 transition">
+            <span class="iconify text-gold-400" data-icon="mdi:chevron-right" data-width="24"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / PLANS -->
+  <section id="pricing" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-gold bottom-0 left-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-green mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span>
+          <span class="text-xs font-semibold text-green-400 tracking-wide uppercase">Agent Plans</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          Service <span class="text-green-gradient">Packages</span>
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Choose the level of service that matches your needs. Every package
+          includes Kenny's personal dedication and expertise.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto reveal">
+        <div class="glass rounded-2xl p-8 hover:border-green-400/30 transition-all duration-300 relative">
+          <div class="text-green-400 text-sm font-semibold mb-2 uppercase tracking-wider">Essential</div>
+          <div class="font-display text-3xl font-bold text-white mb-1">Starter</div>
+          <div class="text-gray-500 text-sm mb-6">Perfect for first-time buyers</div>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-gold-400 text-sm">From</span>
+            <span class="font-display text-4xl font-bold text-gold-gradient">Free</span>
+          </div>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-green-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Property search & matching</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-green-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Market analysis report</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-green-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Scheduled viewings</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-green-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Basic negotiation support</li>
+            <li class="flex items-start gap-2 text-sm text-gray-500"><span class="iconify text-gray-600 mt-0.5"
+                data-icon="mdi:close-circle" data-width="16"></span>Home staging advice</li>
+            <li class="flex items-start gap-2 text-sm text-gray-500"><span class="iconify text-gray-600 mt-0.5"
+                data-icon="mdi:close-circle" data-width="16"></span>Priority booking</li>
+          </ul>
+          <button onclick="openEnquiry()"
+            class="w-full py-3 rounded-xl border border-green-400/30 text-green-400 font-semibold text-sm hover:bg-green-400/10 transition">Get
+            Started</button>
+        </div>
+        <div class="pricing-featured rounded-2xl relative">
+          <div
+            class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 text-xs font-bold z-10">
+            Most Popular</div>
+          <div class="glass rounded-2xl p-8 bg-dark-800/90 h-full">
+            <div class="text-gold-400 text-sm font-semibold mb-2 uppercase tracking-wider">Premium</div>
+            <div class="font-display text-3xl font-bold text-white mb-1">Signature</div>
+            <div class="text-gray-500 text-sm mb-6">Full-service buying experience</div>
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-gold-400 text-sm">Commission</span>
+              <span class="font-display text-4xl font-bold text-gold-gradient">1%</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                  data-icon="mdi:check-circle" data-width="16"></span>Everything in Essential</li>
+              <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                  data-icon="mdi:check-circle" data-width="16"></span>Home staging consultation</li>
+              <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                  data-icon="mdi:check-circle" data-width="16"></span>Priority booking access</li>
+              <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                  data-icon="mdi:check-circle" data-width="16"></span>Professional photography</li>
+              <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                  data-icon="mdi:check-circle" data-width="16"></span>Legal paperwork assistance</li>
+              <li class="flex items-start gap-2 text-sm text-gray-500"><span class="iconify text-gray-600 mt-0.5"
+                  data-icon="mdi:close-circle" data-width="16"></span>VIP developer access</li>
+            </ul>
+            <button onclick="openEnquiry()"
+              class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg hover:scale-[1.02] transition-all">Choose
+              Signature</button>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-8 hover:border-gold-400/30 transition-all duration-300 relative">
+          <div class="text-gold-400 text-sm font-semibold mb-2 uppercase tracking-wider">Exclusive</div>
+          <div class="font-display text-3xl font-bold text-white mb-1">Concierge</div>
+          <div class="text-gray-500 text-sm mb-6">White-glove luxury service</div>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-gold-400 text-sm">Custom</span>
+            <span class="font-display text-4xl font-bold text-gold-gradient">Quote</span>
+          </div>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Everything in Signature</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>VIP developer access</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Interior design coordination</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Mortgage advisory</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>24/7 dedicated support</li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><span class="iconify text-gold-400 mt-0.5"
+                data-icon="mdi:check-circle" data-width="16"></span>Post-move concierge</li>
+          </ul>
+          <button onclick="openEnquiry()"
+            class="w-full py-3 rounded-xl border border-gold-400/30 text-gold-400 font-semibold text-sm hover:bg-gold-400/10 transition">Contact
+            for Quote</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS & OPEN HOUSES -->
+  <section id="events" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-green top-0 right-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-green mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span>
+          <span class="text-xs font-semibold text-green-400 tracking-wide uppercase">Upcoming Events</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          Open Houses & <span class="text-green-gradient">Events</span>
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Join Kenny for exclusive property viewings and market insight events.
+          Limited spots available.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Event 1 -->
+        <div
+          class="glass-green rounded-2xl overflow-hidden group hover:border-green-400/30 transition-all duration-300">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&q=80"
+              alt="Marina Bay Residences luxury condo viewing"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between mb-4">
+              <div
+                class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-400/20 to-green-600/20 flex flex-col items-center justify-center">
+                <span class="text-green-400 text-xs font-bold">JUL</span>
+                <span class="text-white text-lg font-bold leading-none">19</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-semibold">Open
+                House</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2 group-hover:text-green-400 transition">Marina Bay
+              Residences Viewing</h3>
+            <p class="text-gray-400 text-sm mb-4">Exclusive viewing of premium 3-bedroom units with panoramic city
+              views. Refreshments provided.</p>
+            <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:clock-outline"
+                  data-width="14"></span>10:00 AM - 2:00 PM</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:account-group"
+                  data-width="14"></span>8 spots left</span>
+            </div>
+            <button onclick="openEnquiry()"
+              class="w-full py-2.5 rounded-xl border border-green-400/30 text-green-400 font-semibold text-sm hover:bg-green-400/10 transition">Reserve
+              Spot</button>
+          </div>
+        </div>
+        <!-- Event 2 -->
+        <div class="glass-gold rounded-2xl overflow-hidden group hover:border-gold-400/30 transition-all duration-300">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=500&q=80"
+              alt="HDB Upgrading Seminar venue"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between mb-4">
+              <div
+                class="w-14 h-14 rounded-xl bg-gradient-to-br from-gold-400/20 to-gold-600/20 flex flex-col items-center justify-center">
+                <span class="text-gold-400 text-xs font-bold">JUL</span>
+                <span class="text-white text-lg font-bold leading-none">26</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-gold-400/20 text-gold-400 text-xs font-semibold">Workshop</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2 group-hover:text-gold-400 transition">HDB
+              Upgrading Seminar 2025</h3>
+            <p class="text-gray-400 text-sm mb-4">Learn about the latest HDB upgrading policies, grants, and timeline
+              planning from Kenny and guest speakers.</p>
+            <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:clock-outline"
+                  data-width="14"></span>2:00 PM - 5:00 PM</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:account-group"
+                  data-width="14"></span>15 spots left</span>
+            </div>
+            <button onclick="openEnquiry()"
+              class="w-full py-2.5 rounded-xl border border-gold-400/30 text-gold-400 font-semibold text-sm hover:bg-gold-400/10 transition">Register
+              Now</button>
+          </div>
+        </div>
+        <!-- Event 3 -->
+        <div
+          class="glass-green rounded-2xl overflow-hidden group hover:border-green-400/30 transition-all duration-300">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=500&q=80"
+              alt="New launch project VIP preview event"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between mb-4">
+              <div
+                class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-400/20 to-green-600/20 flex flex-col items-center justify-center">
+                <span class="text-green-400 text-xs font-bold">AUG</span>
+                <span class="text-white text-lg font-bold leading-none">02</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-semibold">VIP
+                Event</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2 group-hover:text-green-400 transition">PropNex
+              Exclusive Launch Preview</h3>
+            <p class="text-gray-400 text-sm mb-4">Be the first to view an upcoming new launch project in District 9. VIP
+              access with early bird pricing.</p>
+            <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:clock-outline"
+                  data-width="14"></span>11:00 AM - 1:00 PM</span>
+              <span class="flex items-center gap-1"><span class="iconify" data-icon="mdi:account-group"
+                  data-width="14"></span>5 spots left</span>
+            </div>
+            <button onclick="openEnquiry()"
+              class="w-full py-2.5 rounded-xl border border-green-400/30 text-green-400 font-semibold text-sm hover:bg-green-400/10 transition">Request
+              Invite</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & LOCATION -->
+  <section id="contact" class="relative py-24 overflow-hidden">
+    <div class="bg-glow-gold top-1/2 right-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-gold mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+          <span class="text-xs font-semibold text-gold-400 tracking-wide uppercase">Get In Touch</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          Contact <span class="text-gold-gradient">Kenny Sim</span>
+        </h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Ready to find your dream home? Reach out today for a free,
+          no-obligation consultation.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8 reveal">
+        <div class="space-y-6">
+          <div class="glass-gold rounded-2xl overflow-hidden">
+            <div class="relative h-48">
+              <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=80"
+                alt="PropNex office at HDB Hub Toa Payoh" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5">
+                <div class="text-white font-display font-bold text-lg">PropNex Realty</div>
+                <div class="text-gray-300 text-sm">HDB Hub East Wing, Toa Payoh</div>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="grid sm:grid-cols-2 gap-6">
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                    <span class="iconify text-gold-400" data-icon="mdi:phone" data-width="24"></span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-white mb-1">Phone</div>
+                    <a href="tel:+6590468686"
+                      class="text-gold-400 font-display font-bold hover:text-gold-300 transition">+65 9046 8686</a>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                    <span class="iconify text-green-400" data-icon="mdi:clock" data-width="24"></span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-white mb-1">Hours</div>
+                    <div class="text-green-400 font-semibold">Open 24 Hours</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4 sm:col-span-2">
+                  <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                    <span class="iconify text-gold-400" data-icon="mdi:map-marker" data-width="24"></span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-white mb-1">Office</div>
+                    <div class="text-gray-400 text-sm">480 Lorong 6 Toa Payoh #18-01<br>HDB Hub East Wing, Singapore
+                      319389</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-white/10 h-72">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8!2d103.8495!3d1.3329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da1767eefc0c47%3A0x3d1e1c0e5e5e5e5e!2sHDB%20Hub!5e0!3m2!1sen!2ssg!4v1700000000000!5m2!1sen!2ssg"
+              width="100%" height="100%"
+              style="border:0; filter: invert(90%) hue-rotate(180deg) saturate(1.5) brightness(0.8);" allowfullscreen=""
+              loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-8">
+          <h3 class="font-display text-2xl font-bold text-white mb-2">Send a Message</h3>
+          <p class="text-gray-400 text-sm mb-6">Fill in the form below and Kenny will respond within 24 hours.</p>
+          <form id="contactForm" onsubmit="submitContact(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-gray-400 mb-1.5 uppercase tracking-wider">Name *</label>
+                <input type="text" required
+                  class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition placeholder-gray-600"
+                  placeholder="Your full name">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-gray-400 mb-1.5 uppercase tracking-wider">Phone *</label>
+                <input type="tel" required
+                  class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition placeholder-gray-600"
+                  placeholder="+65 XXXX XXXX">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-400 mb-1.5 uppercase tracking-wider">Email</label>
+              <input type="email"
+                class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition placeholder-gray-600"
+                placeholder="your@email.com">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-400 mb-1.5 uppercase tracking-wider">Interest</label>
+              <select
+                class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition filter-select pr-8">
+                <option value="" class="bg-dark-800">Select your interest</option>
+                <option class="bg-dark-800">Buying a property</option>
+                <option class="bg-dark-800">Selling a property</option>
+                <option class="bg-dark-800">Renting</option>
+                <option class="bg-dark-800">Investment advice</option>
+                <option class="bg-dark-800">HDB upgrade</option>
+                <option class="bg-dark-800">Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-gray-400 mb-1.5 uppercase tracking-wider">Message</label>
+              <textarea rows="4"
+                class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition resize-none placeholder-gray-600"
+                placeholder="Tell Kenny about your property needs..."></textarea>
+            </div>
+            <button type="submit"
+              class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2">
+              <span class="iconify" data-icon="mdi:send" data-width="18"></span>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="relative pt-20 pb-8 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-green-500 flex items-center justify-center">
+              <span class="font-display font-bold text-dark-900 text-lg">K</span>
+            </div>
+            <div>
+              <span class="font-display text-xl font-bold text-white">Kenny Sim</span>
+              <span class="block text-[10px] text-gold-400 tracking-widest uppercase -mt-0.5">PropNex Agent</span>
+            </div>
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Your trusted Singapore real estate advisor. CEA-licensed
+            PropNex Property Agent with a 5.0★ Google rating.</p>
+          <div class="flex gap-3">
+            <a href="#"
+              class="w-9 h-9 rounded-lg glass flex items-center justify-center hover:bg-gold-400/20 transition"><span
+                class="iconify text-gray-400 hover:text-gold-400" data-icon="mdi:facebook" data-width="18"></span></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg glass flex items-center justify-center hover:bg-gold-400/20 transition"><span
+                class="iconify text-gray-400 hover:text-gold-400" data-icon="mdi:instagram" data-width="18"></span></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg glass flex items-center justify-center hover:bg-gold-400/20 transition"><span
+                class="iconify text-gray-400 hover:text-gold-400" data-icon="mdi:linkedin" data-width="18"></span></a>
+            <a href="https://wa.me/6590468686"
+              class="w-9 h-9 rounded-lg glass flex items-center justify-center hover:bg-green-400/20 transition"><span
+                class="iconify text-gray-400 hover:text-green-400" data-icon="mdi:whatsapp" data-width="18"></span></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="text-gray-500 text-sm hover:text-gold-400 transition">Home</a></li>
+            <li><a href="#about" class="text-gray-500 text-sm hover:text-gold-400 transition">About Kenny</a></li>
+            <li><a href="#services" class="text-gray-500 text-sm hover:text-gold-400 transition">Services</a></li>
+            <li><a href="#properties" class="text-gray-500 text-sm hover:text-gold-400 transition">Properties</a></li>
+            <li><a href="#testimonials" class="text-gray-500 text-sm hover:text-gold-400 transition">Reviews</a></li>
+            <li><a href="#pricing" class="text-gray-500 text-sm hover:text-gold-400 transition">Plans</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact Info</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2 text-gray-500 text-sm">
+              <span class="iconify text-gold-400 mt-0.5" data-icon="mdi:map-marker" data-width="16"></span>480 Lorong 6
+              Toa Payoh #18-01<br>HDB Hub East Wing, S'pore 319389
+            </li>
+            <li class="flex items-center gap-2 text-gray-500 text-sm">
+              <span class="iconify text-gold-400" data-icon="mdi:phone" data-width="16"></span><a href="tel:+6590468686"
+                class="hover:text-gold-400 transition">+65 9046 8686</a>
+            </li>
+            <li class="flex items-center gap-2 text-gray-500 text-sm">
+              <span class="iconify text-green-400" data-icon="mdi:clock" data-width="16"></span>Open 24 Hours
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Newsletter</h4>
+          <p class="text-gray-500 text-sm mb-4">Get the latest property listings and market insights delivered to your
+            inbox.</p>
+          <form id="newsletterForm" onsubmit="submitNewsletter(event)" class="flex gap-2">
+            <input type="email" required
+              class="flex-1 px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:border-gold-400 focus:ring-1 focus:ring-gold-400 outline-none transition placeholder-gray-600"
+              placeholder="Your email">
+            <button type="submit"
+              class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-dark-900 font-bold text-sm hover:shadow-lg transition flex-shrink-0">
+              <span class="iconify" data-icon="mdi:send" data-width="18"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-gray-600 text-xs text-center sm:text-left">
+          © 2025 Kenny Sim - Singapore Real Estate Agent | PropNex Property Agent. All rights reserved.
+        </div>
+        <div class="text-gray-600 text-xs">
+          Developed by <span class="text-gold-400 font-semibold">Techyora</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast"
+    class="toast fixed bottom-24 left-1/2 -translate-x-1/2 z-[10001] px-6 py-3 rounded-xl glass-gold shadow-xl flex items-center gap-3 max-w-sm">
+    <span class="iconify text-green-400" data-icon="mdi:check-circle" data-width="20"></span>
+    <span id="toastMsg" class="text-sm text-white font-medium"></span>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) header.classList.add('header-solid');
+      else header.classList.remove('header-solid');
+    });
+
+    let mobileOpen = false;
+    function toggleMobileMenu() {
+      mobileOpen = !mobileOpen;
+      document.getElementById('mobileMenu').classList.toggle('open', mobileOpen);
+      document.getElementById('mobileOverlay').classList.toggle('open', mobileOpen);
+      document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    }
+
+    function openEnquiry() {
+      document.getElementById('enquiryOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeEnquiry() {
+      document.getElementById('enquiryOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('enquiryOverlay').addEventListener('click', function (e) {
+      if (e.target === this) closeEnquiry();
+    });
+
+    function submitEnquiry(e) {
+      e.preventDefault(); closeEnquiry();
+      showToast('Thank you! Kenny will get back to you shortly.'); e.target.reset();
+    }
+    function submitContact(e) {
+      e.preventDefault();
+      showToast('Message sent successfully! Kenny will respond within 24 hours.'); e.target.reset();
+    }
+    function submitNewsletter(e) {
+      e.preventDefault();
+      showToast('Subscribed! Check your inbox for the latest property updates.'); e.target.reset();
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 4000);
+    }
+
+    let currentSlide = 0;
+    const track = document.getElementById('testimonialTrack');
+    const cards = track.children;
+    let slidesPerView = 3;
+
+    function updateSlidesPerView() {
+      if (window.innerWidth < 768) slidesPerView = 1;
+      else if (window.innerWidth < 1024) slidesPerView = 2;
+      else slidesPerView = 3;
+      updateCarousel();
+    }
+    function getMaxSlide() { return Math.max(0, cards.length - slidesPerView); }
+    function updateCarousel() {
+      const pct = (100 / slidesPerView) * currentSlide;
+      track.style.transform = `translateX(-${pct}%)`;
+      updateDots();
+    }
+    function slideTestimonial(dir) {
+      currentSlide = Math.max(0, Math.min(getMaxSlide(), currentSlide + dir));
+      updateCarousel();
+    }
+    function updateDots() {
+      const dc = document.getElementById('testimonialDots');
+      const total = getMaxSlide() + 1;
+      dc.innerHTML = '';
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('button');
+        dot.className = `w-2 h-2 rounded-full transition-all duration-300 ${i === currentSlide ? 'bg-gold-400 w-6' : 'bg-white/20'}`;
+        dot.onclick = () => { currentSlide = i; updateCarousel(); };
+        dc.appendChild(dot);
+      }
+    }
+    window.addEventListener('resize', updateSlidesPerView);
+    updateSlidesPerView();
+
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeEnquiry();
+        if (mobileOpen) toggleMobileMenu();
+      }
+    });
+  </script>
+</body>
+
+</html>
